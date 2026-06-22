@@ -1,0 +1,240 @@
+=== Function: RemoveSpecialChars in File: lliiill11l1111.vba.vba ===
+Function RemoveSpecialChars(ByVal txt As String) As String
+
+'phuc vu tao ma may
+
+    Dim i As Long
+
+    Dim ch As String
+
+    Dim result As String
+
+
+
+    result = txt
+
+
+
+    For i = 1 To Len(result)
+
+
+
+        ch = Mid$(result, i, 1)
+
+
+
+        If Not ch Like "[A-Za-z0-9]" Then
+
+            Mid$(result, i, 1) = "0"
+
+        End If
+
+
+
+    Next
+
+
+
+    RemoveSpecialChars = result
+
+
+
+End Function
+
+================================================================================
+
+=== Function: ReplaceNumberToLetter in File: lliiill11l1111.vba.vba ===
+Function ReplaceNumberToLetter(ByVal txt As String) As String
+
+'phuc vu tao ma may
+
+    Dim i As Long
+
+    Dim ch As String
+
+    Dim n As Long
+
+
+
+    txt = UCase$(txt)
+
+
+
+    For i = 1 To Len(txt)
+
+
+
+        ch = Mid$(txt, i, 1)
+
+
+
+        ' N?u là ch? A-Z
+
+        If ch Like "[A-Z]" Then
+
+
+
+            ' A=1, B=2 ... I=9, J=1...
+
+            n = ((Asc(ch) - 65) Mod 9) + 1
+
+
+
+            Mid$(txt, i, 1) = CStr(n)
+
+
+
+        End If
+
+
+
+    Next i
+
+ 
+
+    
+
+    ReplaceNumberToLetter = txt
+
+
+
+End Function
+
+================================================================================
+
+=== Function: CheckDigit in File: lliiill11l1111.vba.vba ===
+Function CheckDigit(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    CheckDigit = (Mid(s, 3, 1) * 3) Mod 10
+
+End Function
+
+================================================================================
+
+=== Function: Digit2 in File: lliiill1111l11.vba.vba ===
+Function Digit2(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    Digit2 = (Mid(s, 7, 1) * 4) Mod 10
+
+End Function
+
+================================================================================
+
+=== Function: Lay2So in File: lliiill11111l1.vba.vba ===
+Function Lay2So(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+Lay2So = Mid(s, 13, 1) & Mid(s, 8, 1)
+
+End Function
+
+================================================================================
+
+=== Function: FirstDecimal in File: lliiil1ll11111.vba.vba ===
+Function FirstDecimal(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    n = Mid(s, 9, 1)
+
+    X = n ^ (1 / 3)
+
+    FirstDecimal = Int(X * 10) Mod 10
+
+End Function
+
+================================================================================
+
+=== Function: SoThu6 in File: lliiil1l11l111.vba.vba ===
+Function SoThu6(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    X = Mid(s, 6, 1) + 3
+
+    SoThu6 = IIf(X >= 10, Left(X, 1), X)
+
+End Function
+
+================================================================================
+
+=== Function: SoThu78 in File: lliiil1l111l11.vba.vba ===
+Function SoThu78(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    X = Mid(s, 5, 1) + 1
+
+    sothu7 = IIf(X >= 10, Left(X, 1), X)
+
+        Y = Mid(s, 2, 1) + 2
+
+    sothu8 = IIf(Y >= 10, Left(Y, 1), Y)
+
+    SoThu78 = sothu7 & sothu8
+
+End Function
+
+================================================================================
+
+=== Function: SoThu9 in File: lliiil11l1l111.vba.vba ===
+Function SoThu9(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    SoThu9 = Mid(s, 12, 1)
+
+End Function
+
+================================================================================
+
+=== Function: SoThu10 in File: lliiil11l11l11.vba.vba ===
+Function SoThu10(ByVal s As String) As String
+
+'MyWord da duoc Chung nhan Quyen tac gia tai Cuc Ban Quyen tac gia
+
+'Chung toi se thuc hien tat ca cac bien phap de bao ve quyen va loi ich chinh dang cua minh
+
+'Cam on ban da doi xu cong bang
+
+    X = Mid(s, 2, 1) + 7
+
+    SoThu10 = Mid(s, 4, 1) & IIf(X >= 10, Left(X, 1), X)
+
+End Function
+
+================================================================================
+

@@ -1,0 +1,643 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+	<ribbon startFromScratch="false">
+		<tabs>
+			<tab id="customTab" label="MyWord" insertAfterMso="TabView">
+
+				    
+				    <group id="customGroup5"  imageMso="CompareAndCombine" label="MyWord.vn   0984.24.23.27"> 
+				        
+				        
+			                <menu id="DrohIn_3k" itemSize="large" label="In ấn" size="large" imageMso="FilePrint" >
+
+                       		<menu id="Dsdf1" label="In ra giấy" imageMso="FilePrint"  itemSize="large" >			 
+                             <button id="ainT4ck" label="In 2 trang trên 1 tờ A4 [theo chiều Ngang]"  imageMso="PageOrientationLandscape" onAction="In2Trang_TheoChieuNgang"    />
+                                <button id="aMinhhgCT4ck" label="In 2 trang trên 1 tờ A4 [theo chiều Dọc]"  imageMso="PageOrientationPortrait" onAction="In2Trang_TheoChieuDoc"   />
+                                 <button id="asdfgCT4ck" label="In 4 trang trên 1 tờ A4"  imageMso="BorderDrawGrid" onAction="In4Trang_TheoChieuNgang"   />
+                                <button id="aMengfgglu1hghhCT4ck" label="In trang lẻ (1, 3, 5...)"  imageMso="MailMergeMergeToPrinter" onAction="INLE1"    />
+                                <button id="aMegnfgglu1hghhgCT4ck" label="In trang chẵn (2, 4, 6...)"  imageMso="PrintAreaSetPrintArea" onAction="InCHAN1"   />
+                                <button id="CT2tagggchs6G" label="In các File Word trong cùng Folder"  onAction="InFilesInAFolder" image="W"  description="Kích vào nút này, sau đó Select các File Word cần in" />
+                                
+  
+					       	
+					       	 </menu>   
+					       	     
+					       	   <menu id="Dssdfff1" label="In ra máy in ảo PDF24" image="pdf24"  itemSize="large" >			 
+                             <button id="aisdfck" label="In 2 trang trên 1 tờ A4 [theo chiều Ngang]"  imageMso="PageOrientationLandscape" onAction="In2Trang_TheoChieuNgang24"    />
+                                <button id="asdfhhgCT4ck" label="In 2 trang trên 1 tờ A4 [theo chiều Dọc]"  imageMso="PageOrientationPortrait" onAction="In2Trang_TheoChieuDoc24"   />
+                                 <button id="adsfCT4ck" label="In 4 trang trên 1 tờ A4"  imageMso="BorderDrawGrid" onAction="In4Trang_TheoChieuNgang24"   />
+                                <button id="sdfngfgglu1hghhCT4ck" label="In trang lẻ (1, 3, 5...)"  imageMso="MailMergeMergeToPrinter" onAction="INLE124"    />
+                                <button id="asdffgglu1hghhgCT4ck" label="In trang chẵn (2, 4, 6...)"  imageMso="PrintAreaSetPrintArea" onAction="InCHAN124"   />
+                                <button id="CT2sds6G" label="In các File Word trong cùng Folder"  onAction="InFilesInAFolder24" image="W"  description="Kích vào nút này, sau đó Select các File Word cần in" />
+                                
+                         
+					       	
+					       	 </menu>  
+					       	     
+                         	 <menuSeparator id="separatorIN" />
+                         <button id="TBLVIDUfDHH11" label="File Ví dụ"  onAction="ViDuInan" image="vdd"   />
+                          <button id="TBFKHDHfJH11" label="Hướng dẫn"  onAction="INPDFEXin" image="yout"   />  	 
+					     
+
+					       	 </menu> 
+					          
+					    
+	
+					        
+					      
+				                <menu id="DrohdfIn_3k" itemSize="large" label="PDF" size="large" image="PDF" >
+
+                      	 
+                             <button id="ainfsT4ck" label="Chuyển đổi tài liệu hiện tại sang PDF"  imageMso="PageOrientationLandscape" onAction="XuatPDFTrangHienTai"    />
+                                <button id="asfMinhhgCT4ck" label="Chuyển đổi nhiều tài liệu Word sang PDF"  imageMso="PageOrientationPortrait" onAction="WordToPDF_MultiFiles"   />
+                                 <button id="asdfsdfgCT4ck" label="Chuyển đổi PDF sang Word"  imageMso="BorderDrawGrid" onAction="PDF_To_Word_MultiFiles"   />
+                                  	<button id="aMensdfgfgglu1hghhCT4ck" label="In hàng loạt trang PDF (Dùng PDF24)"  imageMso="MailMergeMergeToPrinter" onAction="GhepPDF_BangPDF24"    />
+               
+					      
+				
+            	 
+					          <button id="TsdfBLVIDUfDHH11" label="File Ví dụ"  onAction="ViDUPFDNHE" image="vdd"   />
+                            <button id="MegnffgCT52G" label="Hướng dẫn"  onAction="HuongDanINPDF" image="yout"   />
+					       	   </menu> 				      
+					      
+					      
+					      
+					      				     					 
+           
+            <menu id="ghggf8" label="Nhập liệu nhanh" size="large" image="nln1" itemSize="large" > 
+      
+         
+     <button id="CTdf6" label="Tạo Form tìm kiếm"  onAction="HotroNhapLieu1a_1" imageMso="TableFind" description="Hỗ trợ tạo đến 3 Form tìm kiếm trong 1 File, Phím tắt hiện Form tìm kiếm &#13;&#13;(Ctrl + Alt + F10) (Ctrl + Alt + F11) (Ctrl + Alt + F12)" supertip ="Tạo Form tìm kiếm gợi ý như Google, tìm kiếm Nhân viên, hàng hóa, sản phẩm ... thông qua bảng chọn &#13;&#13;- Bảng chọn 1 (Ctrl + Shift + E) &#13;- Bảng chọn 2 (Ctrl + Shift + R) &#13;- Bảng chọn 3 (Ctrl + Shift + T) " />              
+                  
+                 <button id="CBB11C1" onAction="TaoDanhSachComBobox" label="Chèn Danh sách Sổ xuống (Combobox)" description="Select vào 1 Cột trong bảng word để tạo danh sách" imageMso="ContentControlComboBox" />
+            
+                     <control idMso="PropertyInsert" label="Chèn Trường Nhập liệu Nhanh" />
+            <button id="CBB11C2a" onAction="ChenCheckBox" label="Chèn CheckBox" imageMso="FormControlCheckBox" />
+            <button id="CBB11C2fa" onAction="ChenTruongNgay" label="Chèn Nhập liệu kiểu ngày tháng" imageMso="HeaderFooterCurrentDate" description="Select vào ô ở dòng số 1 có chứa công thức Count trước khi Kích vào nút này" />
+             
+          <button id="MegnudsfgviduT2G" label="File Ví dụ"  onAction="VDNhapLieuNhanh" image="vdd" />
+            <button id="Megnu1fgCT52G" label="Hướng dẫn "  onAction="HuongdanNhapLieuNhanh" image="yout"   />
+            </menu>
+                
+          <menu id="gdfhggf8" label="Tách Họ-Tên" size="large" imageMso="ReviewCompareTwoVersions" itemSize="large" > 
+      
+         
+    
+            
+                 
+           <button id="Menu1kBut2ft3on01" label="Tách Họ-Tên"  onAction="TachHoTen_Hien" imageMso="ReviewCompareTwoVersions"/>    	
+             
+          <button id="MediduT2G" label="File Ví dụ"  onAction="VDTACHHOTEN" image="vdd" />
+            <button id="ffgCT52G" label="Hướng dẫn"  onAction="HuongDanTachHOTEN" image="yout"   />
+            </menu>
+                
+      
+ 				  
+					      	   
+ 					        </group>
+					            
+			
+
+ 
+				<group id="cufsp" >
+					     <menu id="Menu1DropMegvdgnu5ghh_8" label="Word -> Word" size="large" image="wordm" itemSize="large" > 
+					        
+	         
+		
+					           
+					            <menu id="Menu1DropMeggnu5ghh_8" label="Trộn Word sang Word"  itemSize="large" image="wordm"  description="- Trộn hàng loạt Ảnh, Văn bản, Hợp đồng...">
+		                        <button id="ThemDau12NgoacVuog" label="Thêm dấu ngoặc vuông vào dòng Tiêu đề" onAction="ThemNgoacVuongW" image="nv" description="Select dòng tiêu đề (gồm một dòng và nhiều cột), sau đó Click vào nút này" />
+                                <button id="Mengu1ghhCT4" label="Trộn Word sang Word"  onAction="TronDuLL" image="wordm" description="- Hỗ trợ trộn cả Dữ liệu, Ảnh, Bảng biểu, Biểu đồ &#13;&#13;- Select 1 hoặc nhiều dòng cần trộn sang Word, sau đó ấn vào nút này" />
+                                <button id="Mengu1hghCT4pdf" label="Trộn Word sang Word + xuất PDF"  onAction="TaoNhanhVBWord_PDF" image="pdx" description="Hỗ trợ lưu File theo định dạng PDF sau khi trộn"  />
+                                <button id="Mengu1hghCT4inone" label="Trộn Word sang Word [Kểt quả nối tiếp vào 1 File Word]"  onAction="TaoNhanhVBWord_One" image="OneDoc" screentip ="[TuKhoaKoDaux2]" description="Dữ liệu sau khi trộn sẽ nối tiếp nhau vào 1 File Word giống Mail Merge"  />
+                                
+					            <button id="Mengu1hghCT4in" label="Trộn Word sang Word + In"  onAction="TaoNhanhVBWord_In" image="prx" description="Hỗ trợ in từng File, hoặc in hàng loạt File sau khi trộn"  />
+					            <button id="Mengu1hghCT4i24n" label="Trộn Word sang Word + Máy in ảo PDF24"  onAction="TaoNhanhVBWord_Inpdf24"  image="x24" description="Nối File PDF sau khi in; Yêu cầu: máy đã cài phần mềm máy in ảo PDF24"  />
+					             
+					           
+					            <menuSeparator id="seTRpjaratorPD" />
+					            <button id="Megnu1CfgviduT2G" label="File Ví dụ"  onAction="FileViDuHuongDanTron1VB" image="vdd" /> 
+					            <button id="Megnu1fgCT2G" label="Hướng dẫn chi tiết bằng Video"  onAction="HuongDanTron1VBDong" image="yout" />
+
+
+				             
+				               </menu> 
+				                
+ 	
+		       
+				                   
+				                <menu id="M1enggeggnu5ghh_8" label="Trộn Word sang Word [theo Cột]"  description="- Trộn Từ khóa Cột 3 sang Nội dung Cột 4" itemSize="large" image="e2wc" >
+					            <button id="ThsdfVuog" label="Thêm dấu ngoặc vuông vào dòng Tiêu đề" onAction="ThemNgoacVuongW" image="nv" description="Select dòng tiêu đề (gồm một dòng và nhiều cột), sau đó Click vào nút này" />
+                                <button id="Msd1ghhCT4" label="Trộn Word sang Word"  onAction="TronDuLL2cot" image="wd" description="- Hỗ trợ trộn cả Dữ liệu, Ảnh, Bảng biểu, Biểu đồ &#13;&#13;- Select 1 hoặc nhiều dòng cần trộn sang Word, sau đó ấn vào nút này" />
+                                <button id="MsdfhghCT4pdf" label="Trộn Word sang Word + xuất PDF"  onAction="TaoNhanhVBWord_PDF2cot" image="PDF" description="Hỗ trợ lưu File theo định dạng PDF sau khi trộn"  />
+                                
+                                
+					            <button id="MdsfghCT4in" label="Trộn Word sang Word + In"  onAction="TaoNhanhVBWord_In2cot" image="prd" description="Hỗ trợ in từng File, hoặc in hàng loạt File sau khi trộn"  />
+					            <button id="MesdfhCT4i24n" label="Trộn Word sang Word + Máy in ảo PDF24"  onAction="TaoNhanhVBWord_Inpdf242cot" image="pd2" description="Nối File PDF sau khi in; Yêu cầu: máy đã cài phần mềm máy in ảo PDF24"  />
+					             
+					           
+					            <menuSeparator id="seTsgdforPD" />
+					            <button id="MegsdfviduT2G" label="File Ví dụ"  onAction="TronTheoCothi" image="vdd" /> 
+					            <button id="MesdfgCT2G" label="Hướng dẫn chi tiết bằng Video"  onAction="HuongDanTron1VB2cot" image="yout" />
+				               </menu> 
+				                   
+
+      
+				              
+				               </menu> 
+				                   
+				                   
+				                   
+		 <separator id="Sep1aragtor42jk1" />  		                   	        
+				        
+				        
+
+				      
+<menu id="DroppppfgMejnu6f_8" label="Word -> PowerPoint"   image="ppp" itemSize="large"   size="large"  >
+				                           
+				                                
+ <menu id="Menudsdfnu5ghh_8" label="Trộn Word sang Mẫu trên Powerpoint"  itemSize="large"  image="pw"  description="- Trộn Text, ảnh sang mẫu trên Powerpoint">			                               
+  
+  <button id="aThemDau12NgoacVuopppg" label="Thêm dấu ngoặc vuông vào dòng Tiêu đề" onAction="ThemNgoacVuongW" image="nv" description="Select dòng tiêu đề (gồm một dòng và nhiều cột), sau đó Click vào nút này" />
+  <menuSeparator id="sepppparatorMailk6hg" />
+  <button id="CT62gXemInppp" label="Trộn Word Sang PowerPoint"   onAction="MyExcelE2PPP" image="ppp" description= "- Trộn Word sang Mẫu biểu trên PowerPoint, Hỗ trợ xuất ra Ảnh hàng loạt&#13;&#13;- Select 1 hoặc nhiều dòng cần trộn, sau đó ấn vào nút này  " /> 
+  <button id="CT62gXemInppp2" label="Trộn Word Sang PowerPoint [Kết quả nối tiếp vào 1 File]"   onAction="MyExcelE2PPPOne" image="Noi1P"  /> 
+  <button id="CT62gffInppp2" label="Trộn Word Sang PowerPoint [Xuất kết quả ra Ảnh]"   onAction="MyExcelE2PPPAnh" image="xuatjpg"  /> 
+
+ <menuSeparator id="sop7ratorPDl" />
+
+ <button id="CfTopg3Gpppr" label="Video Hướng dẫn chi tiết"  onAction="MyExcelE2P_HD2a" image="yout"   />
+
+<button id="gCT1fg14ppp4546r3G" label="File Ví dụ"  onAction="MyExcelE2P_VD" image="vdd"    />
+
+ </menu>   
+     
+     
+   <menu id="Menf5ghh_8" label="Tạo slide từ file Word"  itemSize="large"  image="pw1"  description="- Chuyển Word thành dạng Slide đơn giản">			                               
+  
+
+				          <button id="D1sdfjor1" label="Bước 1: Đánh dấu Tiêu Đề của mỗi trang Slide" onAction="DANHDAUTIEUDE" image="tit" description="Thêm \\\\ vào cuối Nội dung để xác định tiêu đề"/>
+				           <button id="CsdemInppp" label="Bước 2: Tạo Slide"   onAction="SendToPowerPoint" image="pppc" /> 
+				        
+				         <menuSeparator id="s87tPDl" />
+				         
+				       <button id="CfstGpppr" label="Video Hướng dẫn chi tiết"  onAction="MyExcelE2P_HD2" image="yout"   />
+
+<button id="gtspp4546r3G" label="File Ví dụ"  onAction="MyExcelE2P_VD2" image="vdd"    />
+
+
+ 
+
+
+
+
+
+ </menu>    
+
+	
+	 </menu>    
+				      
+				       <separator id="S1" /> 
+				     
+			     <menu id="DropMenu5_9" label="Gửi Mail hàng loạt"  size="large" image="GMOL" supertip ="Gửi Mail hàng loạt" itemSize="large" >
+                          
+
+					     	 <menu id="DropMenu5G_HDLG1d" label="Gửi Mail hàng loạt  [6 Cột]" itemSize="large" description="-Hỗ trợ CC BCC và Nhiều File đính kèm khác nhau" image="GMOL"  >			 
+
+                               <button id="Menu1GuiMailGMhg" label="Gửi bằng Gmail" onAction="GuiBangGM" image="gmx" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               
+                               
+                               <button id="Menu1GuiMailOLgh" label="Gửi bằng Outlook [Khuyên dùng]" onAction="GMOLNHE" image="ol3" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="Menu1GuiMailOLghdf" label="Gửi bằng Thunderbird" onAction="ThunderbirdOL" image="Tbd" description="Gửi được cả bằng tài khoản Gmail" />
+                               
+                                    <menuSeparator id="sepvfaratokir3ghk" />                  
+                              
+                               <button id="Megnu1CvidjuT2G" label="File Ví dụ"  onAction="ViduGuiMailDOnGian" image="vdd"  /> 
+                                
+                                <button id="TBFKHDHJjH1" label="Hướng dẫn sử dụng" description="Gửi Mail bằng Outlook (hoặc Gmail) có File đính kèm khác nhau"  onAction="ThemNgoacVuongchuLHD12" image="yout"   />
+					       	   
+					       	 
+					       	 </menu> 
+					       	     
+                         <menu id="DropMenu5G_HDLG" label="Gửi Mail bằng Thư Mẫu kết hợp Trộn Word" description="Tự động trộn Thư sau đó gửi cho từng người qua email" image="MailPDF"  itemSize="large" >			 
+
+                                <button id="MenthlGMhg" label="Gửi bằng Gmail" onAction="TronThuGuiBangGM" image="gmd" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               <button id="CTthk63" label="Hướng dẫn tạo 'Mật khẩu ứng dụng' và khai báo tài khoản Gmail"  visible="false" onAction="GuiGmailDG_HDMK" image="passgm" description="-Hướng dẫn tạo 'Mật khẩu ứng dụng Gmail'&#13;&#13;-Hướng dẫn khai báo tài khoản Gmail để gửi thư"/>	
+                               
+                               <button id="MethMailOLgh" label="Gửi bằng Outlook [Khuyên dùng]" onAction="TronThuGuiM" image="old" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="MethMailOLghdf" label="Gửi bằng Thunderbird" onAction="TronThuThunderbirdOL" image="tdd" description="Gửi được cả bằng tài khoản Gmail" />                             
+                              
+                                  <menuSeparator id="sepfvfaratokir3ghk" />  
+                             
+					         
+                               <button id="Dauthauvidui1G" label="File Ví dụ "  onAction="ViduGuiMailDOnTron" image="vdd"   /> 
+                               	 
+                               <button id="Toafifffthongbal" label="Video Hướng dẫn" onAction="HDGuibangluongmailbb" image="yout" />  
+                               
+                                
+					       	 </menu> 
+					       	     				    
+
+					    	<button id="KdPM54" label="Khai báo email để gửi thư hàng loạt từ Word"   onAction="KhaibaoGuiThu" image="khaibao"   />
+
+					   
+					    <button id="CT14jG" label="Hướng dẫn"  visible = "false" onAction="HuongDanGuiMail" image="yout"   />
+					    </menu> 
+					               
+					               <separator id="S2" /> 
+			<menu id="MySu2b1jf1Menu3G21" label="Ảnh" size="large" imageMso="WebControlSubmitWithImage" itemSize="large" >
+
+            <button id="Menu1Buftf21t31on021" imageMso="DrawingCanvasFit" label="Chèn ảnh vào 1 ô (Vừa khít ô)"  onAction="ThemAnhVuaO" description="Ảnh nên để trực tiếp trong thư mục Document, tên ảnh không nên có dấu Tiếng việt, có thể chèn nhiều ảnh cùng lúc"/>
+	
+			<button id="Menhu1fBut112t3on021" imageMso="DrawingCanvasResize" label="Chèn ảnh vào 1 ô (Giữ nguyên tỉ lệ)"  onAction="ThemAnhVuaOTI" description="Ảnh nên để trực tiếp trong thư mục Document, tên ảnh không nên có dấu Tiếng việt , có thể chèn nhiều ảnh cùng lúc"/>	
+                <menuSeparator id="s1eG1kYjpjaratorPD11" />
+
+                                 <button id="CfgfAfn2" label="Chèn ảnh Hàng loạt (Vừa khít ô)"  onAction="ChenAnhHangLoatVuaKhitO" imageMso="DrawingCanvasFit" description="Ảnh sẽ không bị mất khi chuyển File sang máy khác" />
+                                          <button id="CT11gfAfn2" label="Chèn ảnh Hàng loạt (Giữ nguyên tỉ lệ)"  onAction="ChenAHL" imageMso="DrawingCanvasResize" description="Ảnh sẽ không bị mất khi chuyển File sang máy khác" />
+  <menuSeparator id="s1edardsrPD11" />
+  <button id="CTdffInppp2" label="Tạo Ảnh hàng loạt"   onAction="MyExcelE2PPPAnhHD" image="xuatjpg" description="Liên kết dữ liệu trên word với một Mẫu thiết kế có sẵn" />                                        
+ <menuSeparator id="s1eG1kYjpjardsrPD11" />
+                 <button id="TBLVI4Df1UjDHfgH11" label="File Ví dụ"  onAction="ChenanhVDDN" image="vdd"   />
+                               
+                                <button id="TBFf1K4HDHdfjgJH11" label="Hướng dẫn"  onAction="HDABC1CHENA" image="yout"   />
+               
+               </menu>           			
+					     <separator id="iS2" />   
+					       <menu id="Meffhh_8" label="Google Dịch" size="large" image="gooicon" itemSize="large" > 
+				     		     <button id="MfduT2G" label="Dịch Anh -> Việt"  onAction="DichAnhVietN" image="gooicon"  /> 
+					        <button id="CTfs9" label="Dịch Việt -> ANh"  onAction="DichVietAnh" image="gooicon"  supertip ="Select vào vùng cần dịch &#13;&#13;và chạy tính năng này " />
+					        <button id="Megsrrr" label="Dịch Song ngữ"  onAction="DichSongNgu" image="gooicon"  /> 
+  <button id="TBFKdfdJH" label="Hướng dẫn"  onAction="HDDICH" image="yout"   />
+				               </menu> 
+					     
+					      
+					    <separator id="S3" /> 
+<menu id="Mucluc1" label="Tạo Mục Lục" size="large" image="ML" itemSize="large" >
+    
+                             <menu id="Drsdnu3_3k" label="Bước 1: Đánh dấu Mục Lục"  imageMso="SaveSelectionToAutoTextGallery" supertip = "Đọc số ra chữ" itemSize="large" description="Select Text và Đánh dấu">
+				          <button id="Dsdfjor1" label="Mức 1 (Level 1)" onAction="DANHDAUMUCLUC" imageMso="OutlineCollapse" />
+				          <button id="sdfjor2" label="      Mức 2 (Level 2)" onAction="DANHDAUMUCLUC_L2" imageMso="OutlineCollapse" /> 
+				          <button id="Dsdfodr2" label="            Mức 3 (Level 3)" onAction="DANHDAUMUCLUC_L3" imageMso="OutlineCollapse"/> 
+				          <button id="Dsdrfodr2" label="                  Mức 4 (Level 4)" onAction="DANHDAUMUCLUC_L4" imageMso="OutlineCollapse"/> 
+				         <button id="mld12" label="Bỏ đánh dấu Mục Lục" imageMso="CancelInvitation"  onAction="HUYDANHDAUMUCLUC" description="Select vào Mục lục đã được đánh dấu và chạy tính năng"/>
+				         <button id="mlto" onAction="TMDANHDAUMUCLUC" imageMso="TextHighlightColorPicker" label="Tô mầu Mục Lục" description="Tô mầu cho các dòng được Đánh dấu mục lục để dễ nhận biết"/>
+				          <button id="mldto" onAction="BoToMau" imageMso="ClearAll" label="Bỏ Tô mầu Mục Lục" />
+				         </menu>
+				             
+				           <menu id="Drsdsd_3k" label="Bước 2: Tạo Mục Lục tự động"  imageMso="TableOfContentsDialog"  itemSize="large" >
+				          <button id="ddssfto" onAction="TAOMUCLUC" imageMso="TableOfContentsDialog" label="Tạo Mục Lục (Kèm số Trang)" description="Select vào vị trí cần chèn Mục lục Tự động và chạy tính năng"/>
+				             <button id="ml12" label="Cập nhật lại Mục lục" imageMso="MailMergeUpdateLabels"  onAction="CapNhatMucLuc" description="Nếu bạn thêm hoặc xóa các dòng chứa mục lục. Mục lục có thể được cập nhập lại bằng cách ấn vào nút này"/>
+				         </menu>
+				             
+		    <menuSeparator id="seTRpjdsf" />
+  
+				             
+					       	   <button id="TBLVIidDUDHH" label="File để Thực hành"  onAction="VidutaoMucluc" imageMso="Pushpin"   />
+					        <button id="TBFKHDiHdJH" label="Hướng dẫn"  onAction="HDTAOTBLUONGTUDONG" image="yout"   />
+					       	  </menu> 	
+					    
+
+				                    
+					     <separator id="S4" /> 
+					
+					
+							             
+				         <menu id="DropMenur3_3k" label="QR Code"  size="large" image="qr" supertip = "Tạo Qr Code" itemSize="large">
+				            <button id="TBfJH" label="QR4Word"  onAction="QRSHOW" image="QR4W"   />
+				           <button id="fvr8" label="Select Text -> QR / Barcode" image="qrs"  onAction="QRSelect" />
+				          <button id="Docsjorr2" label="Tạo QR / BarCode hàng loạt" onAction="QRSelectCot" image="qr" description="Select 1 cột dữ liệu để tạo hàng loạt QR/BarCode"/> 
+				         <button id="Ddsfr2" label="Khai báo VietQR (tài khoản ngân hàng)" onAction="VietQRKB" image="viq" description="Khai báo tài khoản Ngân hàng, hỗ trợ tạo VietQR động khi trộn thư"/> 
+				                 <button id="TBFfdiHdJH" label="Hướng dẫn"  onAction="HDQR" image="yout"   />
+				                
+				         </menu>
+				             
+				             
+				         <menu id="Drosdfr3_3k" label="Bảng"  size="large" imageMso="TableAutoFormat"  itemSize="large">
+				          <button id="ContextMenuTableCellButton" label="Lặp lại dòng Tiêu đề" imageMso="TableRepeatHeaderRows" onAction="LapLaidongTieude" />
+				           <button id="vdsfoc8" label="Đồng bộ chiều cao trong vùng Select" imageMso="RowHeight"  onAction="DongBoChieuCao" />
+				            <button id="vsdfsfoc8" label="Xóa dòng trống trong vùng Select" imageMso="TableDeleteRows"  onAction="XoaDongNeuOTrongTrongVungChon" />
+				            
+				     
+				            <button id="vffoc8" label="Thêm dấu phân cách hàng nghìn trong vùng Select" imageMso="CommaSign"  onAction="ThemPhanCachhangnghin" />
+				           <button id="fsdfg8" label="Ẩn dòng" imageMso="TableRowSelect"  onAction="AnNhieuDongTrongBang" supertip="Ẩn các dòng trong vùng Select" />
+				         
+				         <button id="Ddfdgr2" label="Hiện dòng" onAction="HienNhieuDong" imageMso="TableInsertRowsBelow" supertip="Hiện lại các dòng đã bị ẩn"/>
+			
+				          <button id="Ddsdfdfr2" label="Hiện Bảng" onAction="HienThiToanBoNoiDungBang" imageMso="TableSelect" supertip="Hiện lại toàn bộ nội dung của Bảng"/>  
+				         <button id="Dfdfr2" label="Lọc Dữ liệu" onAction="LocDLtheoDK" image="loc" supertip="Lọc dữ liệu theo điều kiện"/>  
+				         
+				        	<menu id="DropMenu5_8" label="Tô mầu"    imageMso="ShapeFillColorPickerClassic" itemSize="large"   >
+                                   <button id="CT2" label="Tô mầu cách dòng"  onAction="ToMauCachMotHang_1" imageMso="PivotChartLegendShowHide" description ="Tô màu xen kẽ các dòng Excel nhằm hạn chế tình trạng đọc lệch thông tin giữa các dòng dữ liệu &#13;&#13;Yêu cầu chọn vùng trước khi chạy lệnh " />	
+                           <button id="CT3" label="Tô mầu giá trị trùng nhau"  onAction="GiaTriTrungNhau1_1" imageMso="ConditionalFormattingHighlightDuplicateValues" description="Hỗ trợ trong việc tìm Mã, ID... bị trùng trong 1 cột &#13;&#13;Yêu cầu chọn vùng trước khi chạy lệnh" />
+					       <button id="CT60" label="Tô mầu giá trị duy nhất"  onAction="GiaTriTrungNhau1_2" imageMso="FormattingUnique" description= "Tô mầu giá trị duy nhất trong vùng được Select" />
+				        <button id="CT2G" label="Hướng dẫn"  onAction="HuongDanToMau" image="yout"   />
+				        
+				         </menu> 
+				             
+				         </menu>
+				             
+				              
+				              
+				                <separator id="fS4" />  
+				                 <button id="bffp1" imageMso="NumberListDefault" size="normal" label="STT" onAction="DanhSoThuTuOTrongBang" supertip =  "Đánh số thứ tự tự động"/> 
+				                 		
+                         <menu id="DropMenu3_3k" label="Đọc số"  imageMso="DecimalsDecrease" supertip = "Đọc số ra chữ" itemSize="large">
+				          <button id="Docsjor1" label="Đọc số ra chữ" onAction="ConvertNumberToWord" imageMso="DecimalsDecrease" description="Lựa chọn Số bạn muốn đọc ra chữ bằng cách bôi đen nó, bôi vừa đủ Số cần đọc, sau đó kích vào nút này"/>
+				          <button id="Docsjor2" label="Đọc Ngày tháng ra chữ" onAction="DocNgayThangRaChu_TuSelection" imageMso="DateAndTimeInsert" description="Lựa chọn Số bạn muốn đọc ra chữ bằng cách bôi đen nó, bôi vừa đủ Số cần đọc, sau đó kích vào nút này"/> 
+				          <button id="Docsjodr2" label="Chèn ngày tháng hiện tại_Dạng số" onAction="ChenNgayHienTai" imageMso="HeaderFooterCurrentDate" description="Lựa chọn Số bạn muốn đọc ra chữ bằng cách bôi đen nó, bôi vừa đủ Số cần đọc, sau đó kích vào nút này"/> 
+				          <button id="Docsdjor2" label="Chèn ngày tháng hiện tại_Dạng chữ" onAction="ChenNgayHienTai_text" imageMso="HeaderFooterCurrentDate" description="Lựa chọn Số bạn muốn đọc ra chữ bằng cách bôi đen nó, bôi vừa đủ Số cần đọc, sau đó kích vào nút này"/> 
+				         </menu>
+				             
+				            
+		
+
+					        
+							
+					       	      
+					       	    <menu id="Muclufc1" label="Hiển thị" size="normal" imageMso="LookUp"  >
+				               <button id="ml51" label="Ẩn / Hiện dấu hiệu ngắt dòng (Paragrap)" imageMso="ParagraphMarks"  onAction="ShowParagraph1" />
+					          <button id="ml1" label="Ẩn / Hiện Khoảng trắng" imageMso="ActiveXRadioButton"  onAction="ShowSpace1" />
+                              <button id="ml21" label="Ẩn / Hiện Tab" imageMso="GoToMenuAccess"  onAction="ShowTab1" />
+                               
+                               <button id="CTfff2" label="Ẩn Nội dung đang chọn"   onAction="AnNoiDungDangChon" imageMso="VisibilityInherit" />
+                                 <button id="fdfff2" label="Hiện Nội dung đang chọn"   onAction="HienNoiDungDangChon" imageMso="VisibilityVisible" />
+                                 <button id="mlf21" label="Ẩn / Hiện Tất cả dấu hiệu" imageMso="DataValidationCircleInvalid"  onAction="ShowAll1" />
+                               <button id="vrgfgf" label="Hiển thị Thời gian đọc" imageMso="HeaderFooterCurrentTimeInsert"  onAction="UocTinhThoiGianDoc" />
+					       	  </menu> 
+					       	      
+			<menu id="Mydnu3G21" label="So sánh" size="large" imageMso="GroupCompare" itemSize="large" >
+
+            <button id="Medt31on021" imageMso="ReviewCompareTwoVersions" label="So sánh 2 văn bản"  onAction="SoSanh2VanBan" description="So sánh 2 văn bản để đánh dấu sự khác biệt"/>
+	
+			<button id="Menhd3on021" imageMso="ControlPaddingGallery" label="So sánh 2 Cột dữ liệu [Cột 3 và 4]"  onAction="SosanhBangdulieu" description="So cột 3 và cột 4, trả dữ liệu vào cột 5"/>	
+            <button id="Menhfdon021" imageMso="ParagraphSpacingDecrease" label="So sánh 2 đoạn văn bản trong vùng Select [ENTER]"  onAction="Compare2Doan" description="Select vào 2 đoạn văn bản, chương trình sẽ so sánh và trả kết quả ngay bên dưới đoạn 2"/>	
+            <button id="Menhfn021" imageMso="ParagraphSpacingDecrease" label="So sánh 2 đoạn văn bản trong vùng Select [Phân chia bằng | ]"  onAction="CompareTextBySeparator" description="Select vào 2 đoạn văn bản, chương trình sẽ so sánh và trả kết quả ngay bên dưới đoạn 2"/>	
+                                         
+ <menuSeparator id="s1eG1kdrPD11" />
+                 <button id="TBLVdHfgH11" label="File Ví dụ"  onAction="ViduSS" image="vdd"   />
+                               
+                                <button id="TBddfjgJH11" label="Hướng dẫn"  onAction="HDABC1" image="yout"   />
+               
+               </menu> 
+                   
+					       	      	
+					       	 
+					       	      
+					       	   <menu id="water" showLabel="false" size="large" imageMso="WatermarkCustomDialog"  >
+				               <control idMso="WatermarkGallery" label="Thêm Watermark (dấu chìm dưới văn bản)" enabled="true"  />
+				               <control idMso="WatermarkRemove" label="Bỏ Watermark" enabled="true"  />
+					         
+                              
+					       	  </menu> 	       	       
+					       
+					         <separator id="S7" /> 
+					       		<menu id="DropMenu1_3" label="Khác" size="large" imageMso="ControlWizards" supertip =  "Tiện ích khác" >
+					       		
+				                <button id="v8" label="Mở thư mục chứa văn bản này" imageMso="FileOpen"  onAction="FileOpenP" />
+				               <button id="v5" label="Ghép Nhiều File Word thành 1 File" imageMso="HeaderFooterFilePathInsert"  onAction="MergeMultiDocsIntoOne" />
+					          <button id="v6" label="Ghép Nhiều File Word trong cùng Folder thành 1 File" imageMso="HeaderFooterFilePathInsert"  onAction="MergeFilesInAFolderIntoOneDoc" />
+					           <button id="v10" label="Tách File Word cứ sau xxx trang" imageMso="MasterDocumentSplitSubdocuments"  onAction="DocumentSplitter" />
+	
+					           <button id="vr8" label="Chuyển File Word hiện tại thành PDF" image="PDF"  onAction="W2PDF" />
+					          <button id="vrdoc8" label="Ước tính Thời gian đọc" imageMso="HeaderFooterCurrentTimeInsert"  onAction="UocTinhThoiGianDoc" />
+					         
+                               <button id="vfffs8" label="Tìm kiếm và thay thế Nhiều từ khóa" imageMso="ReplaceDialog"  onAction="ThayNhieuTK" />
+                               <button id="v9" label="Xoay ngang trang đang được Select" imageMso="PageOrientationPortraitLandscape"  onAction="XayNgangTrangDangSelect" />
+                                <button id="v11" label="Tìm kiếm và Tô mầu các từ khóa" imageMso="FindDialog"  onAction="BulkHighlighter" />
+                                <button id="vfs8" label="Định dạng nhanh thành khổ A4" image="A4"  onAction="DinhDangA4" />
+                                <button id="vffs8" label="Xóa dòng trống trong vùng Select" imageMso="RecordsDeleteRecord"  onAction="XoaDongThua_Select" />
+
+					       	  </menu> 
+					       
+					       
+   
+					       
+					       
+					        </group>
+					            
+			
+
+ 
+				<group id="customGroup" label="Khác">
+
+
+			
+				   		
+					    <menu id="MySubMenuG1" showLabel="false" imageMso="FontsReplaceFonts" itemSize="large"  supertip =  "Đổi Font">
+            <button id="Menu1Button01" label="TCVN3toVNI"  onAction="TCVN3toVNI_1" description="Lựa chọn nội dung bạn muốn đổi sang Font VNI bằng cách bôi đen nó, sau đó kích vào nút này"/>
+				<button id="DropM2g_71" label="TCVN3toUNICODE" onAction="TCVN3toUNICODE_1" description="Lựa chọn nội dung bạn muốn đổi sang Font UNICODE bằng cách bôi đen nó, sau đó kích vào nút này" />
+				<button id="DropM3g_71" label="UNICODEtoTCVN3" onAction="UNICODEtoTCVN3_1" description="Lựa chọn nội dung bạn muốn đổi sang Font TCVN3 bằng cách bôi đen nó, sau đó kích vào nút này"/>
+				<button id="DropM4g_71" label="UNICODEtoVNI" onAction="UNICODEtoVNI_1" description="Lựa chọn nội dung bạn muốn đổi sang Font VNI bằng cách bôi đen nó, sau đó kích vào nút này"/>
+				<button id="DropM4g_72" label="VNItoUNICODE" onAction="VNItoUNICODE_1" description="Lựa chọn nội dung bạn muốn đổi sang Font UNICODE bằng cách bôi đen nó, sau đó kích vào nút này"/>
+				<button id="DropM4g_73" label="VNItoTCVN3" onAction="VNItoTCVN3_1" description="Lựa chọn nội dung bạn muốn đổi sang Font TCVN3 bằng cách bôi đen nó, sau đó kích vào nút này"/>
+				
+
+				
+               </menu>
+					   
+					    <menu id="Changc1" showLabel="false" size="normal" imageMso="FontSchemes" itemSize="large" supertip =  "Chuyển đổi chữ Hoa, chữ thường"> 
+					             <button id="Mengu1ghhCT4cdk" label="Chữ hoa đầu câu"  onAction="TitleSentence" description="Lựa chọn nội dung bạn muốn đổi thành chữ hoa đầu câu, bằng cách bôi đen nó, sau đó kích vào nút này"  />
+                                <button id="Mengu1ghhCT4ck" label="chữ thường"  onAction="LowerCas"  description="lựa chọn nội dung bạn muốn đổi thành chữ thường, bằng cách bôi đen nó, sau đó kích vào nút này"  />
+					            <button id="Mengu1hghCT4inck" label="CHỮ HOA"  onAction="UpperCass"  description="LỰA CHỌN NỘI DUNG BẠN MUỐN ĐỔI THÀNH CHỮ HOA, BẰNG CÁCH BÔI ĐEN NÓ, SAU ĐÓ KÍCH VÀO NÚT NÀY" />
+					            <button id="Megnu1CgviduT2Gck" label="Chữ Hoa Đầu Từ"  onAction="TitleWord" description="Lựa Chọn Nội Dung Bạn Muốn Đổi Thành Chữ Hoa Đầu Từ, Bằng Cách Bôi Đen Nó, Sau Đó Kích Vào Nút Này"  /> 
+					            <button id="Megnu1gCT2Gck" label="đẢO NGƯỢC KIỂU CHỮ"  onAction="ToggleCase"    />
+					            <button id="MedsfgCT2Gck" label="Loại dấu Tiếng việt"  onAction="LoaiDauTVnh"    />
+
+				               
+				               </menu> 
+				            <control idMso="FootnoteInsert" enabled="true" size="normal" showLabel="false" />        
+
+				             
+     <separator id="S6" /> 
+				
+					<button id="customButton2" showLabel="false" imageMso="MinusSign" size="normal" onAction="Dau_tru" />
+					<button id="customButton1" showLabel="false" imageMso="PlusSign" size="normal" onAction="Dau_cong" />
+
+			
+					               
+                        <button id="btfdUp1" imageMso="HeaderFooterCurrentTimeInsert" size="normal" showLabel="false" onAction="ThoiLuongHoiNghi" supertip =  "Tính thời lượng Hội nghị"/>              
+                      
+					
+					
+			
+					
+				</group>
+
+
+  	          		<group id="cusytomGhhroup" >
+					<button id="customButtohn1" label="Hướng dẫn sử dụng" size="large" onAction="KenhYMD" imageMso="Help" supertip = "Hướng dẫn sử dụng Tiện ích MyWord từ cơ bản đến nâng cao" />
+					
+				</group>  
+					            
+				<group id="customGroup1g1" imageMso="AdpPrimaryKey" > 		  
+  
+  <menu id="DropMenu2_3" getLabel="getLabelActive" size="large" itemSize="large" imageMso="AdpPrimaryKey" supertip =  "Nhập Mã kích hoạt để dùng Bản My Word không giới hạn tính năng, không hiển thị chữ MyWord.vn khi trộn sang Word, khi gửi Mail..."   >
+				  
+				  <button id="CT0" label="Kích hoạt My Word" description="Bản Không giới hạn Tính năng, bản quyền mãi mãi theo máy, không còn chữ MyWord"  onAction="KeyDangky21" imageMso="AdpPrimaryKey" supertip =  "Nhập Mã kích hoạt để dùng Bản My Word không giới hạn tính năng, không hiển thị chữ MyWord.vn khi trộn sang Word, khi gửi Mail..."  />      
+				 <button id="CT37" label="Hướng dẫn Kích hoạt MyWord"  description="www.myword.vn" onAction="Nganhang_1" image="yout"   />
+				 <button id="CT37mmqtg" label="Giấy chứng nhận Quyền tác giả "  onAction="crrw" image="cr"  description= "Số 4229/2026/QTG do Cục Bản quyền tác giả chứng nhận" />
+				  <button id="CTfs37" label="Một số câu hỏi thường gặp khi kích hoạt MyWord"  description="www.myword.vn" onAction="Nganhang_1TG" imageMso="Help"   />
+				   <menuSeparator id="separatorMail6g" />
+				   <button id="CT3vetoi7" label="Liên hệ:   www.MyWord.vn   Mobile:0984.24.23.27"  description=" Tác giả: Mr Nguyễn Hồng Giang&#13;&#13;Kinh nghiêm công tác: Trưởng phòng, VTV" onAction="Webs_3" imageMso="AutoDial" />
+				   
+				   
+				    <menuSeparator id="separatorMail6gf" />
+				  <button id="CffsT0w"  label="Tải tiện ích cho Excel (Add-in MyExcel)" description= "Bổ sung hàng loạt tính năng cho Excel"  onAction="taitienichw" image="mye" />
+				 
+
+
+
+				 </menu>   
+				     <dialogBoxLauncher>
+            <button id="Moraakkkk" onAction="KeyDangky21"/>
+                  </dialogBoxLauncher>
+				        
+				  
+					</group>	        
+				    
+			</tab>
+			    <tab idMso="TabHome" >
+				<group id="customGroupH" label="MyWord" insertAfterMso="GroupParagraph">
+				    <button id="MDHtren" label="Căn Trên" imageMso="TableCellAlignTopCenter" showLabel="false" size="normal" onAction="CanTrenNhanh" />
+					<button id="custdguttonH" label="Căn giữa" imageMso="TableCellAlignMiddleCenter" showLabel="false" size="normal" onAction="CanGiuaNhanh" />
+					<button id="cufdmButton2H" label="Căn dưới" imageMso="TableCellAlignBottomCenter" showLabel="false" size="normal" onAction="CanDuoiNhanh" />
+					
+				    <button id="MDH" label="Mặc định" imageMso="AlignJustifyHigh" showLabel="false" size="normal" onAction="Mac_dinh" />
+					<button id="customButtonH" label="Định dạng" imageMso="NumberingGallery" showLabel="false" size="normal" onAction="Dinh_dang" />
+					<button id="customButton2H" label="Gạch đầu dòng" imageMso="MinusSign" showLabel="false" size="normal" onAction="Dau_tru" />
+					<button id="customButton1H" label="Thụt vào" imageMso="PlusSign" showLabel="false" size="normal" onAction="Dau_cong" />
+					
+				</group>
+
+			</tab>
+		</tabs>
+	</ribbon>
+	    
+	        <contextMenus>
+	            
+
+               
+	       <!-- Select Ngoài bảng -->       
+      <contextMenu idMso="ContextMenuText">
+
+             <menu id="MySubMenu" label="MyWord" image="W"  >
+                 <button id="Docsor" label="Đọc số ra chữ" onAction="ConvertNumberToWord" imageMso="DecimalsDecrease"/>
+                           		<menu id="Muclu1c1" label="Mục Lục tự động"  image="ML" itemSize="large" >
+				               <button id="ml15" label="Đánh dấu Mục lục" imageMso="SaveSelectionToAutoTextGallery"  onAction="DANHDAUMUCLUC" description="Lựa chọn nội dung bạn muốn đánh dấu Mục lục bằng cách bôi đen nó, bôi vừa đủ nội dung, tránh bôi đen thừa, sau đó kích vào nút này" />
+					          <button id="ml4d12" label="Hủy đánh dấu Mục Lục" imageMso="CancelInvitation"  onAction="HUYDANHDAUMUCLUC" description="Lựa chọn nội dung bạn muốn BỎ đánh dấu Mục lục bằng cách bôi đen nó, sau đó kích vào nút này"/>
+					       	  </menu> 
+             
+              <button id="Docfdr" label="Chuyển Text sang định dạng Viber" onAction="TexttoViber" image="viber"/>
+             
+             <menu id="MySubMenuG" label="Đổi Font" imageMso="FontsReplaceFonts"  >
+           <button id="Menu1Button012" label="TCVN3toVNI"  onAction="TCVN3toVNI_1" />
+				<button id="DropM2g_712" label="TCVN3toUNICODE" onAction="TCVN3toUNICODE_1" />
+				<button id="DropM3g_712" label="UNICODEtoTCVN3" onAction="UNICODEtoTCVN3_1"/>
+				<button id="DropM4g_712" label="UNICODEtoVNI" onAction="UNICODEtoVNI_1"/>
+				<button id="DropM4g_722" label="VNItoUNICODE" onAction="VNItoUNICODE_1"/>
+				<button id="DropM4g_732" label="VNItoTCVN3" onAction="VNItoTCVN3_1"/>
+               </menu>
+
+              
+                    <button id="customButton21" label="Ý lớn" imageMso="MinusSign" onAction="Dau_tru" />
+					<button id="customButton11" label="Ý nhỏ" imageMso="PlusSign"  onAction="Dau_cong" />
+
+
+
+             </menu>
+       
+                    
+ 
+        
+      </contextMenu>
+          
+          
+          <!-- Select 1 ô trong Bảng -->
+              <contextMenu idMso="ContextMenuTextTable">
+             <menu id="MySubMenu1" label="MyWord" image="W"  >
+                 <button id="Docsor1" label="Đọc số ra chữ" onAction="ConvertNumberToWord" imageMso="DecimalsDecrease"/>
+                 <menuSeparator id="sepg3"/>
+                 <button id="Docd1" label="Trộn Word sang Word" onAction="TronDuLL" image="wordm"/>
+                  <button id="MefdCT4in" label="Trộn Word sang Word + In"  onAction="TaoNhanhVBWord_In" image="prx" />
+                        <menuSeparator id="sepg7"/>
+                 <button id="Dfocd1" label="Trộn theo Cột" onAction="TronDuLL2cot" image="wd"/>
+                  <button id="MeffdCT4in" label="Trộn theo Cột 3 + In"  onAction="TaoNhanhVBWord_In2cot" image="prd" />
+                  <menuSeparator id="sepg4"/> 
+                  <button id="Menu1GuifgMailGMhg" label="Gửi bằng Gmail" onAction="GuiBangGM" image="gmx" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               <button id="Menfgu1GuiMailOLgh" label="Gửi bằng Outlook [Khuyên dùng]" onAction="GMOLNHE" image="ol3" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="Mefghnu1GuiMailOLghdf" label="Gửi bằng Thunderbird" onAction="ThunderbirdOL" image="Tbd" description="Gửi được cả bằng tài khoản Gmail" />
+              <menuSeparator id="sepg5"/> 
+              <button id="MefMailGMhg" label="Trộn Word -> gửi Gmail" onAction="TronThuGuiBangGM" image="gmd" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               <button id="MfailOLgh" label="Trộn Word -> gửi Outlook [Khuyên dùng]" onAction="TronThuGuiM" image="old" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="MefMailOLghdf" label="Trộn Word -> gửi Thunderbird" onAction="TronThuThunderbirdOL" image="tdd" description="Gửi được cả bằng tài khoản Gmail" />
+             <menuSeparator id="sepg6"/> 
+               <button id="CT62tInppp" label="Trộn Word Sang PowerPoint"   onAction="MyExcelE2PPP" image="ppp"  /> 
+  <button id="CT6eInppp2" label="Trộn Sang PowerPoint [Xuất ảnh]"   onAction="MyExcelE2PPPAnh" image="xuatjpg"  /> 
+  <menuSeparator id="sepg9"/> 
+                      <button id="Todfggbal11" label="Thêm File đính kèm" onAction="ChonFileDinhKemgg" image="TFDK"   /> 
+               </menu>   
+                  </contextMenu>
+                      
+                      <!-- Select Nhiều hàng trong Bảng -->
+    <contextMenu idMso="ContextMenuTableCell">
+      
+              <menu id="MySudbM3enu1" label="MyWord" image="W"  >
+                 <button id="Dhhgor1" label="Tính Tổng vùng Select" onAction="TinhTongVungSelect" imageMso="AutoSum"/>
+                  <menuSeparator id="s2dfhpg3"/>
+                 <button id="Dgdh1" label="Trộn Word sang Word" onAction="TronDuLL" image="wordm"/>
+                  <button id="M2frtT4in" label="Trộn Word sang Word + In"  onAction="TaoNhanhVBWord_In" imageMso="PrintOptionsMenuWord" />
+                        <menuSeparator id="sethpg7"/>
+                 <button id="Dfrcd1" label="Trộn theo Cột" onAction="TronDuLL2cot" image="wordm"/>
+                  <button id="M2hfdCT4in" label="Trộn theo Cột 3 + In"  onAction="TaoNhanhVBWord_In2cot" imageMso="PrintOptionsMenuWord" />
+                  <menuSeparator id="sr2epg4"/> 
+                  <button id="Mrenu1GuifgMailGMhg" label="Gửi bằng Gmail" onAction="GuiBangGM" image="GMM" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               <button id="Met2nfgu1GuiMailOLgh" label="Gửi bằng Outlook [Khuyên dùng]" onAction="GMOLNHE" image="ol3" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="Me2rfghnu1GuiMailOLghdf" label="Gửi bằng Thunderbird" onAction="ThunderbirdOL" image="Tbd" description="Gửi được cả bằng tài khoản Gmail" />
+              <menuSeparator id="s2ttpg5"/> 
+              <button id="M2ttefMailGMhg" label="Trộn Word -> gửi Gmail" onAction="TronThuGuiBangGM" image="GMM" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này"/>
+                               <button id="Met2failOLgh" label="Trộn Word -> gửi Outlook [Khuyên dùng]" onAction="TronThuGuiM" image="ol3" description="Select 1 hoặc nhiều dòng cần gửi mail, sau đó ấn vào nút này" />
+                               <button id="MrtefMailOLghdf" label="Trộn Word -> gửi Thunderbird" onAction="TronThuThunderbirdOL" image="Tbd" description="Gửi được cả bằng tài khoản Gmail" />
+             <menuSeparator id="s2eepg6"/> 
+               <button id="C2eT62tInppp" label="Trộn Word Sang PowerPoint"   onAction="MyExcelE2PPP" image="ppp"  /> 
+  <button id="CttT6eInppp2" label="Trộn Sang PowerPoint [Xuất ảnh]"   onAction="MyExcelE2PPPAnh" image="xuatjpg"  /> 
+  <menuSeparator id="s24epg9"/> 
+                      <button id="Todftbal11" label="Thêm File đính kèm" onAction="ChonFileDinhKemgg" image="TFDK"   /> 
+               </menu> 
+    </contextMenu>        
+                      
+                      
+                         <!-- Select Cả một cột hoặc cả một hàng -->
+                          <contextMenu idMso="ContextMenuTable">
+      <button id="ContextMenuTableButton" label="Lặp lại dòng Tiêu đề" imageMso="TableRepeatHeaderRows" onAction="LapLaidongTieude" />
+             <menu id="MySubM3enu1" label="MyWord" image="W"  >
+				           <button id="fsdffg8" label="Ẩn dòng" imageMso="TableRowSelect"  onAction="AnNhieuDongTrongBang" supertip="Ẩn các dòng trong vùng Select" />
+				         
+				         <button id="Ddfdfgr2" label="Hiện dòng" onAction="HienNhieuDong" imageMso="TableInsertRowsBelow" supertip="Hiện lại các dòng đã bị ẩn"/>
+			
+				          <button id="Ddsfdfdfr2" label="Hiện Bảng" onAction="HienThiToanBoNoiDungBang" imageMso="TableSelect" supertip="Hiện lại toàn bộ nội dung của Bảng"/>  
+               
+               </menu> 
+      
+    </contextMenu>
+        
+        
+
+   
+        
+
+        
+        
+        
+                      
+    <contextMenu idMso="ContextMenuList">
+                   <button id="customButton211" label="Ý lớn" imageMso="MinusSign" onAction="Dau_tru" />
+					<button id="customButton111" label="Ý nhỏ" imageMso="PlusSign"  onAction="Dau_cong" /> 
+    </contextMenu>
+        
+    
+
+                 
+   </contextMenus>
+       
+	    
+</customUI>
+    
